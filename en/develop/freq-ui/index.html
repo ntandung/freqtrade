@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../images/logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -334,53 +334,6 @@
   
   
   
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Installation
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Installation
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
       <a href="../installation/" class="md-nav__link">
         
@@ -389,7 +342,7 @@
   <span class="md-ellipsis">
     
   
-    Linux/MacOS/Raspberry
+    Installation
   
 
     
@@ -398,42 +351,6 @@
   
 
       </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../windows_installation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Windows
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
     </li>
   
 
@@ -839,6 +756,34 @@
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wallet-balance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wallet Balance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -2072,6 +2017,34 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wallet-balance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wallet Balance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#plot-configurator" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2178,7 +2151,7 @@ This same command can also be used to update freqUI to new releases.</p>
 It is a frontend that can be used to monitor the bot and to interact with it - but freqtrade itself will work perfectly fine without it.</p>
 </div>
 <h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">&para;</a></h2>
-<p>FreqUI does not have it's own configuration file - but assumes a working setup for the <a href="../rest-api/">rest-api</a> is available.
+<p>FreqUI does not have its own configuration file - but assumes a working setup for the <a href="../rest-api/">rest-api</a> is available.
 Please refer to the corresponding documentation page to get setup with freqUI</p>
 <h2 id="ui">UI<a class="headerlink" href="#ui" title="Permanent link">&para;</a></h2>
 <p>FreqUI is a modern, responsive web application that can be used to monitor and interact with your bot.</p>
@@ -2198,6 +2171,16 @@ The theme of the screenshots on this page will adapt to the selected documentati
 On this page, you can also interact with the bot by starting and stopping it and - if configured - force trade entries and exits.</p>
 <p><img alt="FreqUI - trade view" src="../assets/freqUI-trade-pane-dark.png#only-dark" />
 <img alt="FreqUI - trade view" src="../assets/freqUI-trade-pane-light.png#only-light" /></p>
+<h3 id="dashboard">Dashboard<a class="headerlink" href="#dashboard" title="Permanent link">&para;</a></h3>
+<p>The dashboard view provides an overview of the bot's performance and status.
+If multiple bots are connected, the dashboard will show an overview of all connected bots, allowing you to easily switch between them or show just a subset of available bots.</p>
+<h4 id="wallet-balance">Wallet Balance<a class="headerlink" href="#wallet-balance" title="Permanent link">&para;</a></h4>
+<p>New in freqtrade 2026.4: This shows the balance of the bot over time.</p>
+<p>Compared to the "cumulative Profit" chart, this chart will show the actual balance of the bot over time, including unrealized profit and losses, as well as deposits and withdrawals.</p>
+<p>Historic data has re-populated based on available exchange data - however is assumed to be best-effort and may not be 100% accurate.
+More specifically, it won't cover deposits and withdrawals, and will assume a starting balance of current balance - profit/losses.</p>
+<p>For clarity - a "Capture start" marker line is shown on the chart, which indicates the point at which the migration to the new wallet balance tracking system happened.
+Only beyond this point, the wallet balance is expected to be accurate.</p>
 <h3 id="plot-configurator">Plot Configurator<a class="headerlink" href="#plot-configurator" title="Permanent link">&para;</a></h3>
 <p>FreqUI Plots can be configured either via a <code>plot_config</code> configuration object in the strategy (which can be loaded via "from strategy" button) or via the UI.
 Multiple plot configurations can be created and switched at will - allowing for flexible, different views into your charts.</p>
@@ -2242,8 +2225,8 @@ It consists of a list of allowed URL's that are allowed to consume resources fro
 <p>Assuming your application is deployed as <code>https://frequi.freqtrade.io/home/</code> - this would mean that the following configuration becomes necessary:</p>
 <div class="highlight"><pre><span></span><code>{
     //...
-    &quot;jwt_secret_key&quot;: &quot;somethingrandom&quot;,
-    &quot;CORS_origins&quot;: [&quot;https://frequi.freqtrade.io&quot;],
+    "jwt_secret_key": "somethingRandomSomethingRandom123",
+    "CORS_origins": ["https://frequi.freqtrade.io"],
     //...
 }
 </code></pre></div>
@@ -2252,8 +2235,8 @@ It consists of a list of allowed URL's that are allowed to consume resources fro
 <p>The correct configuration for this case is <code>http://localhost:8080</code> - the main part of the URL including the port.</p>
 <div class="highlight"><pre><span></span><code>{
     //...
-    &quot;jwt_secret_key&quot;: &quot;somethingrandom&quot;,
-    &quot;CORS_origins&quot;: [&quot;http://localhost:8080&quot;],
+    "jwt_secret_key": "somethingRandomSomethingRandom123",
+    "CORS_origins": ["http://localhost:8080"],
     //...
 }
 </code></pre></div>
@@ -2370,10 +2353,10 @@ Such a configuration will not take effect, and the cors errors will remain.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.annotate", "search.share", "content.code.copy", "content.action.edit", "navigation.top", "navigation.footer"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.annotate", "search.share", "content.code.copy", "content.action.edit", "navigation.top", "navigation.footer"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "provider": "mike"}}</script>
     
     
-      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../javascripts/config.js"></script>
       

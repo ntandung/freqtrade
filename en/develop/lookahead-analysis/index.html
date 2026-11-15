@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../images/logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -334,53 +334,6 @@
   
   
   
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Installation
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Installation
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
       <a href="../installation/" class="md-nav__link">
         
@@ -389,7 +342,7 @@
   <span class="md-ellipsis">
     
   
-    Linux/MacOS/Raspberry
+    Installation
   
 
     
@@ -398,42 +351,6 @@
   
 
       </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../windows_installation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Windows
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
     </li>
   
 
@@ -2127,6 +2044,11 @@ This is done by not looking at the strategy code itself, but at changed indicato
 <li><code>order_types</code> are forced to be "market" (late entries) unless <code>--lookahead-allow-limit-orders</code> is set.</li>
 </ul>
 <p>These are set to avoid users accidentally generating false positives.</p>
+<div class="admonition tip">
+<p class="admonition-title">Running lookahead-analysis via freqUI</p>
+<p><code>lookahead-analysis</code> can also be run through freqUI when running freqtrade in <a href="../utils/#webserver-mode">webserver mode</a>.
+As the analysis can run for a while, it is executed as a background task.</p>
+</div>
 <h2 id="lookahead-analysis-command-reference">Lookahead-analysis command reference<a class="headerlink" href="#lookahead-analysis-command-reference" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="go">usage: freqtrade lookahead-analysis [-h] [-v] [--no-color] [--logfile FILE]</span>
 <span class="go">                                    [-V] [-c PATH] [-d PATH] [--userdir PATH]</span>
@@ -2158,7 +2080,9 @@ This is done by not looking at the strategy code itself, but at changed indicato
 <span class="go">  -i, --timeframe TIMEFRAME</span>
 <span class="go">                        Specify timeframe (`1m`, `5m`, `30m`, `1h`, `1d`).</span>
 <span class="go">  --timerange TIMERANGE</span>
-<span class="go">                        Specify what timerange of data to use.</span>
+<span class="go">                        Limit action to a specific timerange. Format:</span>
+<span class="go">                        (`yyyymmdd` or `yyyymmddThhmm` - e.g.</span>
+<span class="go">                        `20240101-20240201T1200`).</span>
 <span class="go">  --data-format-ohlcv {json,jsongz,feather,parquet}</span>
 <span class="go">                        Storage format for downloaded candle (OHLCV) data.</span>
 <span class="go">                        (default: `feather`).</span>
@@ -2180,7 +2104,7 @@ This is done by not looking at the strategy code itself, but at changed indicato
 <span class="go">  --enable-dynamic-pairlist</span>
 <span class="go">                        Enables dynamic pairlist refreshes in backtesting. The</span>
 <span class="go">                        pairlist will be generated for each new candle if</span>
-<span class="go">                        you&#39;re using a pairlist handler that supports this</span>
+<span class="go">                        you're using a pairlist handler that supports this</span>
 <span class="go">                        feature, for example, ShuffleFilter.</span>
 <span class="go">  --dry-run-wallet, --starting-balance DRY_RUN_WALLET</span>
 <span class="go">                        Starting balance, used for backtesting / hyperopt and</span>
@@ -2191,10 +2115,7 @@ This is done by not looking at the strategy code itself, but at changed indicato
 <span class="go">  --strategy-list STRATEGY_LIST [STRATEGY_LIST ...]</span>
 <span class="go">                        Provide a space-separated list of strategies to</span>
 <span class="go">                        backtest. Please note that timeframe needs to be set</span>
-<span class="go">                        either in config or via command line. When using this</span>
-<span class="go">                        together with `--export trades`, the strategy-name is</span>
-<span class="go">                        injected into the filename (so `backtest-data.json`</span>
-<span class="go">                        becomes `backtest-data-SampleStrategy.json`</span>
+<span class="go">                        either in config or via command line.</span>
 <span class="go">  --export {none,trades,signals}</span>
 <span class="go">                        Export backtest results (default: trades).</span>
 <span class="go">  --backtest-filename, --export-filename PATH</span>
@@ -2224,9 +2145,9 @@ This is done by not looking at the strategy code itself, but at changed indicato
 <span class="go">                        useful if you are redirecting output to a file.</span>
 <span class="go">  --logfile, --log-file FILE</span>
 <span class="go">                        Log to the file specified. Special values are:</span>
-<span class="go">                        &#39;syslog&#39;, &#39;journald&#39;. See the documentation for more</span>
+<span class="go">                        'syslog', 'journald'. See the documentation for more</span>
 <span class="go">                        details.</span>
-<span class="go">  -V, --version         show program&#39;s version number and exit</span>
+<span class="go">  -V, --version         show program's version number and exit</span>
 <span class="go">  -c, --config PATH     Specify configuration file (default:</span>
 <span class="go">                        `userdir/config.json` or `config.json` whichever</span>
 <span class="go">                        exists). Multiple --config options may be used. Can be</span>
@@ -2264,7 +2185,7 @@ If the programmer is not careful or oblivious how things work internally
 <p>It will start with a backtest of all pairs to generate a baseline for indicators and entries/exits.
 After this initial backtest runs, it will look if the <code>minimum-trade-amount</code> is met and if not cancel the lookahead-analysis for this strategy.<br />
 If this happens, use a wider timerange to get more trades for the analysis, or use a timerange where more trades occur.</p>
-<p>After setting the baseline it will then do additional backtest runs for every entry and exit separately.<br />
+<p>After setting the baseline it will then do additional backtest runs for every entry and exit separately, with a pairlist of length 1.<br />
 When these verification backtests complete, it will compare both dataframes (baseline and sliced) for any difference in columns' value and report the bias.
 After all signals have been verified or falsified a result table will be generated for the user to see.</p>
 <h3 id="how-to-find-and-remove-bias-how-can-i-salvage-a-biased-strategy">How to find and remove bias? How can I salvage a biased strategy?<a class="headerlink" href="#how-to-find-and-remove-bias-how-can-i-salvage-a-biased-strategy" title="Permanent link">&para;</a></h3>
@@ -2309,7 +2230,10 @@ This would lead to a false-negative, i.e. the strategy will be reported as non-b
 Please don't use any options like enabling position stacking as this will distort the number of checked signals.
 If you decide to do so, then make doubly sure that you won't ever run out of <code>max_open_trades</code> slots,
 and that you have enough capital in the backtest wallet configuration.</li>
-<li>limit orders in combination with <code>custom_entry_price()</code> and <code>custom_exit_price()</code> callbacks can cause late / delayed entries and exists, causing false positives.
+<li><code>lookahead-analysis</code> assumes that backtesting a single pair behaves identically to backtesting the full pairlist, as the verification runs use a pairlist containing only the pair being verified.
+Strategies that behave differently depending on the pairlist will therefore be reported as biased (false positive) - for example a <code>leverage()</code> or <code>custom_stake_amount()</code> callback using <code>len(self.dp.current_whitelist())</code>, or <code>populate_*</code> methods that rank against other pairs.
+This applies to every strategy method, not just the ones listed here.</li>
+<li>limit orders in combination with <code>custom_entry_price()</code> and <code>custom_exit_price()</code> callbacks can cause late / delayed entries and exits, causing false positives.
 To avoid this - market orders are forced for this command. This implicitly means that <code>custom_entry_price()</code> and <code>custom_exit_price()</code> callbacks are not called.
 Using <code>--lookahead-allow-limit-orders</code> will skip the override and use your configured order types - however has shown to eventually produce false positives.</li>
 <li>In the results table, the <code>biased_indicators</code> column
@@ -2420,10 +2344,10 @@ will falsely flag FreqAI target indicators defined in <code>set_freqai_targets()
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.annotate", "search.share", "content.code.copy", "content.action.edit", "navigation.top", "navigation.footer"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.annotate", "search.share", "content.code.copy", "content.action.edit", "navigation.top", "navigation.footer"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "provider": "mike"}}</script>
     
     
-      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../javascripts/config.js"></script>
       

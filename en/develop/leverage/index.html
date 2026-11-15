@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../images/logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -334,53 +334,6 @@
   
   
   
-    
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Installation
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Installation
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
       <a href="../installation/" class="md-nav__link">
         
@@ -389,7 +342,7 @@
   <span class="md-ellipsis">
     
   
-    Linux/MacOS/Raspberry
+    Installation
   
 
     
@@ -398,42 +351,6 @@
   
 
       </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../windows_installation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Windows
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
     </li>
   
 
@@ -1374,6 +1291,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#liquidation-warnings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liquidation warnings
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Liquidation warnings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cross-margin-liquidation-warning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cross margin - Liquidation warning
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#isolated-margin-liquidation-warning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Isolated margin - Liquidation warning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#unavailable-funding-rates" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2282,6 +2238,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#liquidation-warnings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liquidation warnings
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Liquidation warnings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cross-margin-liquidation-warning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cross margin - Liquidation warning
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#isolated-margin-liquidation-warning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Isolated margin - Liquidation warning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#unavailable-funding-rates" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2363,10 +2358,6 @@
 
 
 <h1 id="trading-with-leverage">Trading with Leverage<a class="headerlink" href="#trading-with-leverage" title="Permanent link">&para;</a></h1>
-<div class="admonition warning">
-<p class="admonition-title">Beta feature</p>
-<p>This feature is still in it's testing phase. Should you notice something you think is wrong please let us know via Discord or via Github Issue.</p>
-</div>
 <div class="admonition note">
 <p class="admonition-title">Multiple bots on one account</p>
 <p>You can't run 2 bots on the same account with leverage. For leveraged / margin trading, freqtrade assumes it's the only user of the account, and all liquidation levels are calculated based on this assumption.</p>
@@ -2394,8 +2385,8 @@ Also, never risk more than what you can afford to lose.</p>
 <li>Profits gained/lost are equal to the change in value of the assets (minus trading fees).</li>
 </ul>
 <h3 id="leverage-trading-modes">Leverage trading modes<a class="headerlink" href="#leverage-trading-modes" title="Permanent link">&para;</a></h3>
-<p>With leverage, a trader borrows capital from the exchange. The capital must be re-payed fully to the exchange (potentially with interest), and the trader keeps any profits, or pays any losses, from any trades made using the borrowed capital.</p>
-<p>Because the capital must always be re-payed, exchanges will <strong>liquidate</strong> (forcefully sell the traders assets) a trade made using borrowed capital when the total value of assets in the leverage account drops to a certain point (a point where the total value of losses is less than the value of the collateral that the trader actually owns in the leverage account), in order to ensure that the trader has enough capital to pay the borrowed assets back to the exchange. The exchange will also charge a <strong>liquidation fee</strong>, adding to the traders losses.</p>
+<p>With leverage, a trader borrows capital from the exchange. The capital must be repaid fully to the exchange (potentially with interest), and the trader keeps any profits, or pays any losses, from any trades made using the borrowed capital.</p>
+<p>Because the capital must always be repaid, exchanges will <strong>liquidate</strong> (forcefully sell the traders assets) a trade made using borrowed capital when the total value of assets in the leverage account drops to a certain point (a point where the total value of losses is less than the value of the collateral that the trader actually owns in the leverage account), in order to ensure that the trader has enough capital to pay the borrowed assets back to the exchange. The exchange will also charge a <strong>liquidation fee</strong>, adding to the traders losses.</p>
 <p>For this reason, <strong>DO NOT TRADE WITH LEVERAGE IF YOU DON'T KNOW EXACTLY WHAT YOUR DOING. LEVERAGE TRADING IS HIGH RISK, AND CAN RESULT IN THE VALUE OF YOUR ASSETS DROPPING TO 0 VERY QUICKLY, WITH NO CHANCE OF INCREASING IN VALUE AGAIN.</strong></p>
 <h4 id="margin-currently-unavailable">Margin (currently unavailable)<a class="headerlink" href="#margin-currently-unavailable" title="Permanent link">&para;</a></h4>
 <p>Trading occurs on the spot market, but the exchange lends currency to you in an amount equal to the chosen leverage. You pay the amount lent to you back to the exchange with interest, and your profits/losses are multiplied by the leverage specified.</p>
@@ -2403,9 +2394,9 @@ Also, never risk more than what you can afford to lose.</p>
 <p>Perpetual swaps (also known as Perpetual Futures) are contracts traded at a price that is closely tied to the underlying asset they are based off of (ex.). You are not trading the actual asset but instead are trading a derivative contract. Perpetual swap contracts can last indefinitely, in contrast to futures or option contracts.</p>
 <p>In addition to the gains/losses from the change in price of the futures contract, traders also exchange <em>funding fees</em>, which are gains/losses worth an amount that is derived from the difference in price between the futures contract and the underlying asset. The difference in price between a futures contract and the underlying asset varies between exchanges.</p>
 <p>To trade in futures markets, you'll have to set <code>trading_mode</code> to "futures".
-You will also have to pick a "margin mode" (explanation below) - with freqtrade currently only supporting isolated margin.</p>
-<div class="highlight"><pre><span></span><code><span class="nt">&quot;trading_mode&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;futures&quot;</span><span class="p">,</span>
-<span class="nt">&quot;margin_mode&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;isolated&quot;</span>
+You will also have to pick a "margin mode" (explanation below).</p>
+<div class="highlight"><pre><span></span><code><span class="nt">"trading_mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"futures"</span><span class="p">,</span>
+<span class="nt">"margin_mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"isolated"</span>
 </code></pre></div>
 <h5 id="pair-namings">Pair namings<a class="headerlink" href="#pair-namings" title="Permanent link">&para;</a></h5>
 <p>Freqtrade follows the <a href="https://docs.ccxt.com/#/README?id=perpetual-swap-perpetual-future">ccxt naming conventions for futures</a>.
@@ -2416,11 +2407,11 @@ While freqtrade currently only supports one margin mode, this will change, and b
 <p>The possible values are: <code>isolated</code>, or <code>cross</code>.</p>
 <h4 id="isolated-margin-mode">Isolated margin mode<a class="headerlink" href="#isolated-margin-mode" title="Permanent link">&para;</a></h4>
 <p>Each market(trading pair), keeps collateral in a separate account</p>
-<div class="highlight"><pre><span></span><code><span class="nt">&quot;margin_mode&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;isolated&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nt">"margin_mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"isolated"</span>
 </code></pre></div>
 <h4 id="cross-margin-mode">Cross margin mode<a class="headerlink" href="#cross-margin-mode" title="Permanent link">&para;</a></h4>
 <p>One account is used to share collateral between markets (trading pairs). Margin is taken from total account balance to avoid liquidation when needed.</p>
-<div class="highlight"><pre><span></span><code><span class="nt">&quot;margin_mode&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;cross&quot;</span>
+<div class="highlight"><pre><span></span><code><span class="nt">"margin_mode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cross"</span>
 </code></pre></div>
 <p>Please read the <a href="../exchanges/">exchange specific notes</a> for exchanges that support this mode and how they differ.</p>
 <div class="admonition warning">
@@ -2452,6 +2443,28 @@ This artificial liquidation price is calculated as:</p>
 <p class="admonition-title">A <code>liquidation_buffer</code> of 0.0, or a low <code>liquidation_buffer</code> is likely to result in liquidations, and liquidation fees</p>
 <p>Currently Freqtrade is able to calculate liquidation prices, but does not calculate liquidation fees. Setting your <code>liquidation_buffer</code> to 0.0, or using a low <code>liquidation_buffer</code> could result in your positions being liquidated. Freqtrade does not track liquidation fees, so liquidations will result in inaccurate profit/loss results for your bot. If you use a low <code>liquidation_buffer</code>, it is recommended to use <code>stoploss_on_exchange</code> if your exchange supports this.</p>
 </div>
+<h2 id="liquidation-warnings">Liquidation warnings<a class="headerlink" href="#liquidation-warnings" title="Permanent link">&para;</a></h2>
+<p><em>Defaults to <code>0.2</code></em></p>
+<p><code>liquidation_warn_ratio</code> sends a notification once an open position gets close to its <a href="#understand-liquidation_buffer">liquidation buffer</a> - giving you the chance to react before freqtrade force-closes the position.</p>
+<div class="admonition warning">
+<p class="admonition-title">Experimental - best effort only</p>
+<p>Liquidation warnings are a new, experimental feature and are sent on a best effort basis. They rely on the liquidation price reported by the exchange (or freqtrade's estimate in dry-run), which is only refreshed periodically. A fast market move, a liquidation stop jumping between two refreshes - which is common in highly leveraged cross margin - or the bot being stopped can all result in a position being force-closed <em>without</em> a prior warning.</p>
+</div>
+<p>It is expressed as a fraction of the price move that would use up a position's margin - <code>100% / leverage</code>, so a 10% move for a 10x position. With the default of <code>0.2</code> a 10x position is warned about once its liquidation stop is less than 2% away (<code>0.2 * 10%</code>), a 5x position once it is less than 4% away.</p>
+<p>Measuring it this way keeps the setting meaningful regardless of leverage - a plain price distance would trigger at wildly different points for a 2x and a 20x position (and for high leverage, immediately on entry). A freshly opened position reads a little below <code>1.0</code>, as the exchange's maintenance margin and <code>liquidation_buffer</code> take their share of the move right away - the more so the higher the leverage.</p>
+<p>The reference is the liquidation stop described above, which already includes <code>liquidation_buffer</code> - not the exchange's raw liquidation price. Set the value to <code>0</code> to disable these notifications. The corresponding telegram notification can also be silenced or disabled via <a href="../telegram-usage/#control-telegram-noise"><code>notification_settings</code></a> (<code>liquidation_warning</code>).</p>
+<p>To avoid a stream of messages while a position sits close to its stop, a warning for the same position is repeated at most once per day. It is repeated earlier if the remaining distance halves compared to the last warning, and the state is reset once the position recovers to a comfortable distance again. No warning is sent for positions with open, unfilled exit orders.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warnings are not a substitute for a stoploss</p>
+<p>A liquidation warning is only sent while the bot is running, and reaching it means your regular stoploss did not trigger first. It is a last resort notification, not a risk management tool.</p>
+</div>
+<h3 id="cross-margin-liquidation-warning">Cross margin - Liquidation warning<a class="headerlink" href="#cross-margin-liquidation-warning" title="Permanent link">&para;</a></h3>
+<p>A single, account wide message is sent - all positions share the same collateral, so a loss on one position moves the liquidation stop of every other position closer as well. The message names the position closest to its stop, along with how many positions are currently at risk. It is sent again when a different position becomes the closest one, or when the closest position halves its remaining distance. Each position is still exited individually once it reaches its own liquidation stop.</p>
+<p>As the distance is measured from the current price, a stop being pulled closer by losses elsewhere on the account - other positions falling, funding fees, realized losses, a withdrawal, or positions on the same account that this bot does not manage - is picked up the same way as the position itself falling.</p>
+<p>Adding collateral to the account moves the liquidation stop away from all positions at once. freqtrade refreshes cross liquidation prices at startup, on every order fill, and twice per hour - so it can take up to 30 minutes until the warning check picks up a changed stop, in either direction.</p>
+<h3 id="isolated-margin-liquidation-warning">Isolated margin - Liquidation warning<a class="headerlink" href="#isolated-margin-liquidation-warning" title="Permanent link">&para;</a></h3>
+<p>Each position is warned about separately.</p>
+<p>Be aware that an isolated position's collateral is fixed at the amount committed to it - <strong>adding funds to your account will not move its liquidation stop</strong>. Your options in this case are to reduce or close the position.</p>
 <h2 id="unavailable-funding-rates">Unavailable funding rates<a class="headerlink" href="#unavailable-funding-rates" title="Permanent link">&para;</a></h2>
 <p>For futures data, exchanges commonly provide the futures candles, the marks, and the funding rates. However, it is common that whilst candles and marks might be available, the funding rates are not. This can affect backtesting timeranges, i.e. you may only be able to test recent timeranges and not earlier, experiencing the <code>No data found. Terminating.</code> error. To get around this, add the <code>futures_funding_rate</code> config option as listed in <a href="../configuration/">configuration.md</a>, and it is recommended that you set this to <code>0</code>, unless you know a given specific funding rate for your pair, exchange and timerange. Setting this to anything other than <code>0</code> can have drastic effects on your profit calculations within strategy, e.g. within the <code>custom_exit</code>, <code>custom_stoploss</code>, etc functions.</p>
 <div class="admonition warning">
@@ -2569,10 +2582,10 @@ This artificial liquidation price is calculated as:</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.annotate", "search.share", "content.code.copy", "content.action.edit", "navigation.top", "navigation.footer"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "provider": "mike"}}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.annotate", "search.share", "content.code.copy", "content.action.edit", "navigation.top", "navigation.footer"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "provider": "mike"}}</script>
     
     
-      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../javascripts/config.js"></script>
       
